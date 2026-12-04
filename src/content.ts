@@ -12,14 +12,14 @@ export type Letter = {
 }
 
 export const hero = {
-  title: 'Oi, Bebê Águia.',
+  title: 'Iai Bebê Águia, digo Ana Carla.',
   subtitle:
     'Isso aqui é a continuação da sua carta. Vai com calma e, se for chorar, o lenço fica por sua conta.',
 }
 
 export const prayer = {
   title: 'Uma oração pra você',
-  lead: 'O versículo que me fez pensar em você:',
+  lead: 'Um versiculo para ti',
   verse: {
     text: '“mas os que esperam no Senhor renovam as suas forças, sobem com asas como águias; correm e não se cansam; caminham e não se fatigam.”',
     ref: 'Isaías 40:31',
@@ -134,7 +134,7 @@ export const egg = {
   paragraphs: [
     'Se você chegou até aqui, abriu tudo e cutucou o ovo até ele chocar. Eu esperava exatamente isso de você.',
     'Eu esqueci de escrever sua carta no retiro, mas nunca esqueci de você. Obrigado por ser uma amiga que chora por tudo e ri comigo de tudo.',
-    'Pode ir longe. Eu fico aqui torcendo por você, com a cestinha pronta pra quando precisar descansar.',
+    'Pode ir longe. Eu fico aqui torcendo por você, sempre disponível quando quiser rir ou apenas conversar. E se algum dia você se sentir sozinha, lembra que tem um amigo que não esquece de você.',
   ],
   sign: 'Gabriel',
 }
